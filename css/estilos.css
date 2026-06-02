@@ -1,0 +1,29 @@
+/* Selector +{ propiedad : calor ; ...} */
+
+body {
+    background-color: #0b5ed7;
+
+}
+ p,h4,h5{
+     color: white;
+ }
+
+ .barra_navegacion{
+     border: 2px solid white;
+     text-align: center;
+ }
+
+ .contenido p,h5{
+     color: black;
+     font-style: italic;
+ }
+
+ .pie_pagina{
+     border: 2px solid white;
+     text-align: center;
+ }
+
+ .pie_pagina p{
+     padding: 0;
+     margin: 0;
+ }
